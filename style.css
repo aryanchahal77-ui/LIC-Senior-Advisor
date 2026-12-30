@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #172b4d;
+    line-height: 1.6;
+}
+
+header {
+    background: #062653;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ffca28;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    color: white;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffca28;
+}
+
+.call, .btn {
+    background: #ffca28;
+    color: #062653;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.hero {
+    min-height: 480px;
+    padding: 90px 7%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(110deg, #062653, #164b82);
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: #ffca28;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    color: #ffca28;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: white;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+section h2 {
+    color: #062653;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    border-bottom: 4px solid #ffca28;
+}
+
+.card h3 {
+    color: #062653;
+    margin-bottom: 12px;
+}
+
+#contact {
+    background: #eaf0f8;
+}
+
+#contact p {
+    margin: 12px 0;
+}
+
+footer {
+    background: #062653;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 60px 7%;
+    }
+}
