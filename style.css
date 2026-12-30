@@ -156,9 +156,18 @@ footer {
         justify-content: center;
         gap: 12px;
     }
+    
+    
 
     .hero {
         min-height: 400px;
         padding: 60px 7%;
     }
+}
+.hero h1 {
+    font-family: "Noto Sans Devanagari", Arial, sans-serif;
+    font-size: clamp(30px, 5vw, 55px);
+    line-height: 1.5;
+    color: #ffca28;
+    overflow-wrap: anywhere;
 }
